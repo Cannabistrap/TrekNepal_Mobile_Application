@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SignupPage extends StatefulWidget {
   const SignupPage({super.key});
@@ -90,7 +90,9 @@ class _SignupPageState extends State<SignupPage> {
                   controller: _emailController,
                   keyboardType: TextInputType.emailAddress,
                   textInputAction: TextInputAction.next,
-                  decoration: const InputDecoration(hintText: 'you@example.com'),
+                  decoration: const InputDecoration(
+                    hintText: 'you@example.com',
+                  ),
                   validator: (value) {
                     final email = value?.trim() ?? '';
                     if (email.isEmpty) return 'Enter your email';
@@ -170,10 +172,7 @@ class _SignupPageState extends State<SignupPage> {
                   },
                 ),
                 const SizedBox(height: 24),
-                FilledButton(
-                  onPressed: _signup,
-                  child: const Text('Sign up'),
-                ),
+                FilledButton(onPressed: _signup, child: const Text('Sign up')),
                 const SizedBox(height: 16),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
