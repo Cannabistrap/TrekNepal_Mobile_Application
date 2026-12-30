@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'login_page.dart';
 
@@ -26,25 +26,22 @@ class _OnboardData {
 class _OnboardingPageState extends State<OnboardingPage> {
   final PageController _controller = PageController();
   int _currentPage = 0;
-
   static const List<_OnboardData> _pages = [
     _OnboardData(
       icon: Icons.route,
       title: 'Track every day',
-      description:
-          'Create a trek like Annapurna Circuit or Langtang and record your route, distance and altitude each day.',
+      description: 'Create a trek like Annapurna circuit or Langtang and record your route, distance and altitude each day',
     ),
     _OnboardData(
       icon: Icons.photo_camera,
       title: 'Capture moments',
-      description:
-          'Add photos, notes and voice memos. Each one is saved with the time, altitude and place.',
+      description: 'Add photos, notes and voice memos. Each one is saved with the time, altitude and place',
     ),
     _OnboardData(
       icon: Icons.auto_stories,
       title: 'Record every day of your trek, then read it back as a story',
       description:
-          'Keep the whole trek as a journal, even when there is no signal.',
+          'keep the whole trek as a journal, even when there is no signal',
     ),
   ];
 
@@ -160,8 +157,3 @@ class _OnboardingPageState extends State<OnboardingPage> {
     );
   }
 }
-              
-  
-    
-  
-

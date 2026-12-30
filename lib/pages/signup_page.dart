@@ -76,7 +76,9 @@ class _SignupPageState extends State<SignupPage> {
                   controller: _nameController,
                   textInputAction: TextInputAction.next,
                   textCapitalization: TextCapitalization.words,
-                  decoration: const InputDecoration(hintText: 'Enter your full name'),
+                  decoration: const InputDecoration(
+                    hintText: 'Enter your full name',
+                  ),
                   validator: (value) {
                     if (value == null || value.trim().isEmpty) {
                       return 'Enter your name';
@@ -108,8 +110,9 @@ class _SignupPageState extends State<SignupPage> {
                   controller: _phoneController,
                   keyboardType: TextInputType.phone,
                   textInputAction: TextInputAction.next,
-                  decoration:
-                      const InputDecoration(hintText: 'Enter your contact number'),
+                  decoration: const InputDecoration(
+                    hintText: 'Enter your contact number',
+                  ),
                   validator: (value) {
                     final phone = value?.trim() ?? '';
                     if (phone.isEmpty) return 'Enter your contact number';
